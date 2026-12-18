@@ -85,6 +85,11 @@ class Matthew:
 ---
 
 <p align="center">
+  <sub>📜 Certified</sub><br>
+  <a href="https://www.boot.dev/certificates/a5560aa2-9cc8-417c-acdd-6ac8d271fcc3"><img height="120" src="https://api.boot.dev/v1/static/certificate/a5560aa2-9cc8-417c-acdd-6ac8d271fcc3" alt="Boot.dev — Learn Data Structures and Algorithms in Python"></a>
+</p>
+
+<p align="center">
   <a href="https://matthewcruz.org">matthewcruz.org</a> ·
   <a href="https://www.linkedin.com/in/matthewcruzv/">LinkedIn</a> ·
   <a href="https://orcid.org/0009-0000-6033-8554">ORCID</a>
