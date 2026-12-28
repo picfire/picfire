@@ -20,7 +20,7 @@ reverse engineering and game preservation.
 | Layer | What I reach for |
 |---|---|
 | Services and APIs | Python (FastAPI, Flask), Go |
-| Data | PostgreSQL, SQLite, raw SQL over ORMs when it matters |
+| Data | PostgreSQL, SQLite|
 | Low-level | C, C++, MIPS and PPC reverse engineering, static recompilation |
 | Glue | Docker, Git, Linux, CI |
 | When I have to | TypeScript, React |
@@ -80,4 +80,4 @@ Identification Number (fork of [idlesign/vininfo](https://github.com/idlesign/vi
 - Query performance and schema design that doesn't fall over at scale
 - Shipping side projects faster than I abandon them
 
-<sub>Certified: [Learn Data Structures and Algorithms in Python](https://www.boot.dev/certificates/a5560aa2-9cc8-417c-acdd-6ac8d271fcc3), Boot.dev</sub>
+<sub>Learning on [Boot.dev](https://www.boot.dev/u/picfire)</sub>
