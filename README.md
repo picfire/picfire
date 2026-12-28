@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Backend developer · CS student @ Arizona State University</b><br>
-  <sub>📍 Arizona / Seoul </sub>
+  <sub>📍 Arizona </sub>
 </p>
 
 ```
