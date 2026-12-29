@@ -1,26 +1,26 @@
-# Matthew Cruz
+<p>
+<a href="https://matthewcruz.org">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/banner-dark-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Matthew Cruz, backend and systems. Open to internships. An animated preview of matthewcruz.org, styled after ALTIMIT MINE OS.">
+  </picture>
+</a>
+</p>
 
-Backend developer and computer science student at Arizona State University
-
-[Website](https://matthewcruz.org) · [LinkedIn](https://www.linkedin.com/in/matthewcruzv/) · [Devpost](https://devpost.com/picfire) · [ORCID](https://orcid.org/0009-0000-6033-8554)
-
-```
-┌─ ALTIMIT MINE OS ────────────────────────────────────────────────┐
-│  USER.EXE  ›  matthew cruz                                       │
-│  NODE: ACTIVE   ·   DISCIPLINE: BACKEND + SYSTEMS                │
-│  MODE: OPEN TO BACKEND INTERNSHIPS AND COLLABS                   │
-└──────────────────────────────────────────────────────────────────┘
-```
-
+Computer science student at Arizona State University and software engineering intern at U-Haul through my capstone.
 I build APIs, data pipelines, and things that stay boring under load. Outside of that, I work on
 reverse engineering and game preservation.
+
+[Website](https://matthewcruz.org) · [LinkedIn](https://www.linkedin.com/in/matthewcruzv/) · [Devpost](https://devpost.com/picfire) · [ORCID](https://orcid.org/0009-0000-6033-8554)
 
 ### ⌬ &nbsp;STACK.SYS
 
 | Layer | What I reach for |
 |---|---|
-| Services and APIs | Python (FastAPI, Flask), Go |
-| Data | PostgreSQL, SQLite|
+| Services and APIs | C# (ASP.NET Core), Python (FastAPI, Flask), Go |
+| Data | PostgreSQL, SQLite |
 | Low-level | C, C++, MIPS and PPC reverse engineering, static recompilation |
 | Glue | Docker, Git, Linux, CI |
 | When I have to | TypeScript, React |
@@ -37,37 +37,48 @@ are posting against today's chart. Code rejects any trade plan whose entry, stop
 
 <sub>C# · ASP.NET Core · SignalR · Python · FastAPI · DuckDB · React · TypeScript</sub>
 
-#### [RatchetAndClank-P2P](https://github.com/picfire/RatchetAndClank-P2P)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Preserving Ratchet & Clank (2002) through decompilation. The original game code is rebuilt as readable C,
-function by function, until it compiles to a binary identical to retail. It's a work in progress and
-includes no game assets.
+**[Ratchet & Clank decompilation](https://github.com/picfire/RatchetAndClank-P2P)**
 
-<sub>C · MIPS · PS2 · Fork of [lombyte-project/Lombyte](https://github.com/lombyte-project/Lombyte)</sub>
+Rebuilding the original 2002 game code as readable C, function by function, until it compiles to a binary identical to retail. Work in progress, no game assets included.
 
-#### [dot-hack-versus-port-mali-fix](https://github.com/picfire/dot-hack-versus-port-mali-fix)
+<sub>C · MIPS · PS2 · Fork of [Lombyte](https://github.com/lombyte-project/Lombyte)</sub>
 
-A fix for the native Android and Windows port of .hack//Versus (PS3). Arm Mali and Immortalis GPUs
-rendered the whole game magenta, because their Vulkan drivers can't sample its DXT (BC1 to BC3) textures.
-I added a path that decodes those textures on the CPU instead.
+</td>
+<td width="50%" valign="top">
 
-<sub>C · Vulkan · ARM64 · Fork of [joseflores-dev/dot-hack-versus-port](https://github.com/joseflores-dev/dot-hack-versus-port)</sub>
+**[.hack//Versus Mali fix](https://github.com/picfire/dot-hack-versus-port-mali-fix)**
 
-#### [Impulsa](https://github.com/picfire/HackASU)
+Arm Mali GPUs rendered this native PS3 port entirely magenta, because their drivers can't sample its DXT textures. I added a path that decodes them on the CPU.
 
-A web platform for people moving abroad to work or study, with an AI chat assistant, guided lessons and a
-community forum on visas, culture and local resources. Won the Claude: Education & Social Good award at
-HackASU 2025.
+<sub>C · Vulkan · ARM64 · Fork of [dot-hack-versus-port](https://github.com/joseflores-dev/dot-hack-versus-port)</sub>
 
-<sub>Next.js · React · TypeScript · Tailwind · Clerk · Claude · [Live site](https://hack-asu.vercel.app/) · [Devpost](https://devpost.com/software/impulsa)</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-#### [EduSCAItion](https://github.com/jesus-aguilar-pro/EduSCAItion)
+**[Impulsa](https://github.com/picfire/HackASU)**
 
-A K-12 tool that teaches variables, data types and logic through Monstercode, a battle game inspired by
-Pokémon, with an AI chatbot for going deeper. Won SoDA: K12 Computer Science Education at
-InnovationHacks 2025.
+Helps people moving abroad to work or study, with an AI chat assistant, guided lessons and a community forum. Won Claude: Education & Social Good at HackASU 2025.
+
+<sub>Next.js · TypeScript · Claude · [Live site](https://hack-asu.vercel.app/) · [Devpost](https://devpost.com/software/impulsa)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[EduSCAItion](https://github.com/jesus-aguilar-pro/EduSCAItion)**
+
+Teaches K-12 students variables, data types and logic through a battle game inspired by Pokémon. Won SoDA: K12 Computer Science Education at InnovationHacks 2025.
 
 <sub>JavaScript · HTML · CSS · [Live site](https://eduscaition.vercel.app/) · [Devpost](https://devpost.com/software/eduscaition)</sub>
+
+</td>
+</tr>
+</table>
 
 Also: [flappybirdproject](https://github.com/picfire/flappybirdproject), Flappy Bird in Python, and
 [extractvin](https://github.com/picfire/extractvin), which reads the useful details out of a Vehicle
